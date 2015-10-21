@@ -1,1 +1,6 @@
-Welcome to the textbook wiki!
+## Glossary
+
+|  	| O 	| X 	|
+|:-----:	|:--------:	|:---------------:	|
+| posts 	| つぶやき 	| Tweet・ツイート 	|
+|  	|  	|  	|
